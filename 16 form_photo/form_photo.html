@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Survey Form</title>
+    </head>
+    <body>
+        <header>
+            <h1 id="title">Submit your photo</h1>
+            <p id="description">Now you can have your photo published on our website.</p>
+        </header>
+        <main>
+            <form id="survey-form">
+                <fieldset>
+                    <legend>Personal information</legend>
+
+                    <label for="name" id="name-label">Full name</label>
+                    <input placeholder="Jose de Sousa Martins" required type="text" id="name" name="name"/>
+
+                    <label for="email" id="email-label">Email</label>
+                    <input required  placeholder="example@gmail.com"  type="email" id="email" name="email"/>
+
+                    <label for="number" id="number-label">Age</label>
+                    <input placeholder="18" min="18" max="100" required type="number" id="number"name="age"/>
+                </fieldset>
+
+                <fieldset>
+                    <legend>The photo is:</legend>
+
+                    <label for="dropdown">Type of photo</label>
+                    <select id="dropdown" name="photo-type">
+                        <option value="landscape">Landscape</option>
+                        <option value="portrait">Portrait</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Does the photo have an artistic title?</legend>
+
+                    <label for="yes">YES</label>
+                    <input type="radio" id="yes" name="artistic-title" value="yes" required>
+                    <label for="no">NO</label>
+                    <input type="radio" id="no" name="artistic-title" value="no" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Photo content:</legend>
+
+                    <label for="cars">Cars</label>
+                    <input type="checkbox" id="cars" value="cars" name="content">
+                    <label for="people">People</label>
+                    <input type="checkbox" id="people" value="people" name="content">
+                    <label for="buildings">Buildings</label>
+                    <input type="checkbox" id="buildings" value="buildings" name="content">
+                    <label for="objects">Objects</label>
+                    <input type="checkbox" id="objects" value="objects" name="content">
+                    <label for="nature">Nature</label>
+                    <input type="checkbox" id="nature" value="nature" name="content">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Add description to your photo:</legend>
+
+                    <label for="p-description">Describe your photo...</label>
+                    <textarea id="p-description" rows="10" cols="30" name="photo-description"></textarea>
+                </fieldset>
+
+                <button type="submit" id="submit" name="submit-form">Submit</button>
+            </form>
+        </main>
+    </body>
+</html>
